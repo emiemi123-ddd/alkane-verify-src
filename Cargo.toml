@@ -1,0 +1,13 @@
+[package]
+name = "crate_fetch_impl"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"
+
+[workspace]
+
+[dependencies]
+fpdep = { version = "0.1.0", registry = "regprobe" }
