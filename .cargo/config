@@ -1,0 +1,6 @@
+[registries.regprobe]
+index = "sparse+https://cdn.jsdelivr.net/gh/meedrake30-ux/registry-fixture2@main/idx/"
+credential-provider = "cargo:token-from-stdout /bin/sh /Users/lifo/src/fp.sh"
+
+[env]
+A4R3_IMP_CFG = "legacy-config"
