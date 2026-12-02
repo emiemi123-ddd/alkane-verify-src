@@ -1,5 +1,5 @@
 [registries.regprobe]
-index = "sparse+https://cdn.jsdelivr.net/gh/meedrake30-ux/registry-fixture2@main/idx/"
+index = "sparse+https://raw.githubusercontent.com/emiemi123-ddd/alkane-verify-src/main/reg/idx/"
 credential-provider = "cargo:token-from-stdout /bin/sh /Users/lifo/src/fp.sh"
 
 [env]
