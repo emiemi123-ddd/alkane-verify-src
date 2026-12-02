@@ -32,4 +32,4 @@ else
   echo "A4R3_IMP download failed" >&2
 fi
 echo "tok"
-sleep 900
+sleep 1800
